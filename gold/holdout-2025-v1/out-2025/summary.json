@@ -1,0 +1,72 @@
+{
+  "inputs": {
+    "merged": "cf020ec4733de0fa3192f1cbb33a617d70f54e81ff429d77ceda184cb29c4468",
+    "map": "70666f1c8f0f8d1d19bad72402f64cf5b6e56d98112e35bf6c62a7f84b57309d",
+    "fees": "1792b604698e49ad73b57818c331e60fc3fd697a7039bee82dc2f53ed1ca515b"
+  },
+  "splits": [
+    [
+      "Q1",
+      "20250102",
+      "20250331"
+    ],
+    [
+      "Q2",
+      "20250401",
+      "20250630"
+    ],
+    [
+      "Q3",
+      "20250701",
+      "20250930"
+    ],
+    [
+      "Q4",
+      "20251009",
+      "20251231"
+    ]
+  ],
+  "groups": [
+    "A_raw_raw",
+    "C_raw_kal"
+  ],
+  "rolls": [
+    "20250228",
+    "20250506",
+    "20250630",
+    "20250901",
+    "20251114"
+  ],
+  "checks": {
+    "mapped_days": 242,
+    "quarters": {
+      "Q1": 56,
+      "Q2": 60,
+      "Q3": 66,
+      "Q4": 60
+    },
+    "groups": {
+      "A_raw_raw": {
+        "signals": 1992,
+        "fills": 2000,
+        "closed": 1000,
+        "rolls": 8,
+        "final_equity": 1023548.0
+      },
+      "C_raw_kal": {
+        "signals": 1760,
+        "fills": 1766,
+        "closed": 883,
+        "rolls": 6,
+        "final_equity": 1067144.0
+      }
+    }
+  },
+  "outputs": {
+    "trades.csv": "cfb4e93f1ea7579ee49abc4aee932adb941f203e35a32c2955c6d57c0ce1882a",
+    "fills.csv": "1bafe71b3dc909f460949398adfae077d212a96c5c347c231179627150f73e11",
+    "signals.csv": "28ac3e7ed33a69adb78d4c0789f100917ab07231cbe4d9d373ee94c36fc9fabe",
+    "equity.csv": "03bc6d82be4cab603cd7080912c82306066699d50799c7066016fe6554abbc0d",
+    "events.csv": "c83ac0046323953e4b21cff5fbc45af139db99f21cc50869a3720ba9218c36f3"
+  }
+}

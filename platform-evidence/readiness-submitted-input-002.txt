@@ -1,0 +1,1 @@
+继续执行上一条任务的环境与数据盘点。补充执行记录：上一轮 DeepSeek-V4-Flash 实际调用返回 MISSING_CREDENTIAL，缺少 deepseek-official 的 API Key，未运行任何诊断。当前临时使用已配置的 kimi-for-coding 只做环境盘点，不承担最终 DeepSeek Flash 证据评审或评分。请把此次失败、模型切换和最终评审仍受阻写入报告。现在实际调用工具完成可独立的检查与文件交付，不运行正式回测，不下单；遇到有限权限阻止写入时明确显示需要的具体操作。

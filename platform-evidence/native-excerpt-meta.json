@@ -1,0 +1,19 @@
+{
+  "session_id": "52639f2b-9026-4c01-8817-a77c8a62d6c3",
+  "archive_filename": "session.jsonl.zstd",
+  "archive_sha256_at_extraction": "011946a07c04abbec241f42285a2c74262923921e44d03d8f488d2abaefbc263",
+  "seq_range": [
+    716388,
+    1078305
+  ],
+  "counts": {
+    "user/message": 18,
+    "tool/call": 652,
+    "assistant/message": 8,
+    "turn/end": 8,
+    "tool/result": 652
+  },
+  "selection": "Actual user text, tool-call names, PandaData query method/parameters, linked tool-result canonical message hashes, last public assistant text of each completed turn, turn/end. Runtime context and reasoning excluded. Complete saved PandaData bytes and request IDs are indexed under gold/evidence/holdout-2025-v1 and gold/evidence/forward-au-v1.",
+  "tool_call_ids_without_linked_result": 0,
+  "result_selection": "First matching result for each call ID. SHA-256 of the tool-result content block encoded as UTF-8 JSON, sorted keys, compact separators, ensure_ascii=False. Tool output payloads are not replicated in the excerpt."
+}

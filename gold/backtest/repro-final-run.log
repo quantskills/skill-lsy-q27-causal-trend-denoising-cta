@@ -1,0 +1,12 @@
+fail-closed: freeze + input SHA baselines OK
+grid: 192 days set-diff vs frozen expected_for OK (20916 bars); OHLC per-bar reconciliation OK
+active_window: {'AU2602.SHF': ('20260106', '20260113'), 'AU2604.SHF': ('20260114', '20260310'), 'AU2606.SHF': ('20260311', '20260519'), 'AU2608.SHF': ('20260520', '20260717'), 'AU2610.SHF': ('20260720', '20260911'), 'AU2612.SHF': ('20260914', '20261023')}
+roll_plan: {'20260114': ('AU2602.SHF', 'AU2604.SHF'), '20260311': ('AU2604.SHF', 'AU2606.SHF'), '20260520': ('AU2606.SHF', 'AU2608.SHF'), '20260720': ('AU2608.SHF', 'AU2610.SHF'), '20260914': ('AU2610.SHF', 'AU2612.SHF')}
+roll coverage: all 5 effective-day old-contract opens present
+fee coverage: 192 (td,symbol) pairs all present
+scenario primary: replay done
+scenario no_slip: replay done
+scenario slip_2tick: replay done
+scenario fee_x1.5: replay done
+outputs: ['common_events.csv', 'equity.csv', 'events.csv', 'fills.csv', 'labels.csv', 'manifest.json', 'matches.csv', 'metrics.json', 'pairs.csv', 'signals.csv', 'trades.csv']
+DONE

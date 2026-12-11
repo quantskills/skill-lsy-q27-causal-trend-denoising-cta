@@ -1,0 +1,7 @@
+class,bars,gross_diff,fee_diff,slip_diff,net_diff
+same_position,0,0.0,0.0,0.0,0.0
+baseline_only,0,0.0,0.0,0.0,0.0
+filtered_only,0,0.0,0.0,0.0,0.0
+opposite,0,0.0,0.0,0.0,0.0
+both_flat,0,0.0,0.0,0.0,0.0
+TOTAL,,0.0,0.0,0.0,0.0

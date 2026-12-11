@@ -1,0 +1,17 @@
+group,segment,n_events,false_matched,false_unmatched,noreturn_matched,noreturn_unmatched,uneval_matched,uneval_unmatched
+A_raw_raw,dev,313,163,0,150,0,0,0
+A_raw_raw,test1,143,68,0,75,0,0,0
+A_raw_raw,test2,155,84,0,71,0,0,0
+A_raw_raw,test3,149,72,0,76,0,1,0
+B_kal_kal,dev,313,96,67,120,30,0,0
+B_kal_kal,test1,143,40,28,58,17,0,0
+B_kal_kal,test2,155,48,36,60,11,0,0
+B_kal_kal,test3,149,37,35,63,13,0,1
+C_raw_kal,dev,313,137,26,142,8,0,0
+C_raw_kal,test1,143,60,8,62,13,0,0
+C_raw_kal,test2,155,71,13,65,6,0,0
+C_raw_kal,test3,149,61,11,68,8,1,0
+D_kal_raw,dev,313,109,54,124,26,0,0
+D_kal_raw,test1,143,45,23,66,9,0,0
+D_kal_raw,test2,155,54,30,62,9,0,0
+D_kal_raw,test3,149,45,27,65,11,0,1

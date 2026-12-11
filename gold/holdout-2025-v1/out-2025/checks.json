@@ -1,0 +1,25 @@
+{
+  "mapped_days": 242,
+  "quarters": {
+    "Q1": 56,
+    "Q2": 60,
+    "Q3": 66,
+    "Q4": 60
+  },
+  "groups": {
+    "A_raw_raw": {
+      "signals": 1992,
+      "fills": 2000,
+      "closed": 1000,
+      "rolls": 8,
+      "final_equity": 1023548.0
+    },
+    "C_raw_kal": {
+      "signals": 1760,
+      "fills": 1766,
+      "closed": 883,
+      "rolls": 6,
+      "final_equity": 1067144.0
+    }
+  }
+}

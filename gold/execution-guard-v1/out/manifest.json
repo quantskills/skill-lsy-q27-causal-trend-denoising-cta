@@ -1,0 +1,123 @@
+{
+ "run_at": "2026-10-26T21:33:01+08:00",
+ "python": "Python 3.12.4",
+ "platform": "macOS-10.16-x86_64-i386-64bit",
+ "command": "python3 backtest/run_real.py",
+ "cwd": "/Users/dmiwu/Documents/QuantSkills/cta-causal-denoising/gold",
+ "inputs": {
+  "configs/protocol.offline-frozen.md": "67765ce6839ec9af0987f9b933d2a5864e188be81a3d74236eef40589954bf63",
+  "configs/offline-machine.json": "8e08a44212917fbf0c8349e513c2185febc5766ba4189d5e31fdb6afdae1f18a",
+  "data/supplement/merged-contract-bars-v1.csv": "d76fc18aba4a41987a18f01c106a667ae2ed2a8d40d362deb093cb5ee9103574",
+  "data/supplement/mapped-candidate-bars-v2.csv": "f704ea5abcc95a85eaabb8f3bde19f05e4ff6ec2b7aa9bcd31c33dfbb455f457",
+  "data/main-contract-map.csv": "0c782acf038a0eb07125a0c5df8100d505ee194ec7b67f645ff2d5c066da371c",
+  "data/supplement/au-exchange-fees-by-date.csv": "6bb5f349f2bc20c88a7bf9e70d26d82a6be10d0a336d5c037cea5ec7a17d135b",
+  "dev/cta_core/rules.py": "eae49047d601cfae7151eb77f02b09aebae89f35ac1f6114184efb6bd28f659f",
+  "dev/cta_core/kalman.py": "96a430c1904919498979d8daca9a73cff85b0867c8cae9fe07dd40533b3227df",
+  "dev/cta_core/labels.py": "41f5c5d35e443c8a00ea6bb1fe212d7d4cd27a12309891f20fe492ede927c8b8",
+  "backtest/runner.py": "3344282ec2551dc251bdd5a4ed6ec915a5e657f78a360d0c327a36e859d644be",
+  "backtest/run_real.py": "fa3cc3eccbabac68359f9e5c18ac7725a8c6b9128b10707f58fee82ec31942bc"
+ },
+ "ranges": {
+  "merged_rows": 24069,
+  "candidate_rows": 20916,
+  "mapped_days": 192,
+  "splits": [
+   [
+    "dev",
+    "20260105",
+    "20260430"
+   ],
+   [
+    "test1",
+    "20260506",
+    "20260629"
+   ],
+   [
+    "test2",
+    "20260630",
+    "20260821"
+   ],
+   [
+    "test3",
+    "20260824",
+    "20261023"
+   ]
+  ],
+  "roll_plan": {
+   "20260114": [
+    "AU2602.SHF",
+    "AU2604.SHF"
+   ],
+   "20260311": [
+    "AU2604.SHF",
+    "AU2606.SHF"
+   ],
+   "20260520": [
+    "AU2606.SHF",
+    "AU2608.SHF"
+   ],
+   "20260720": [
+    "AU2608.SHF",
+    "AU2610.SHF"
+   ],
+   "20260914": [
+    "AU2610.SHF",
+    "AU2612.SHF"
+   ]
+  },
+  "wide_bars": [
+   [
+    "AU2604",
+    "2026-01-29 23:20"
+   ],
+   [
+    "AU2606",
+    "2026-05-19 21:05"
+   ]
+  ]
+ },
+ "outputs": [
+  "common_events.csv",
+  "equity.csv",
+  "events.csv",
+  "fills.csv",
+  "guard-manifest.json",
+  "labels.csv",
+  "matches.csv",
+  "matches_overall.csv",
+  "metrics.json",
+  "pairs.csv",
+  "segment_metrics.csv",
+  "signals.csv",
+  "trades.csv"
+ ],
+ "single_run": false,
+ "no_post_result_tuning": true,
+ "code_sha256": {
+  "runner.py": "3344282ec2551dc251bdd5a4ed6ec915a5e657f78a360d0c327a36e859d644be",
+  "run_real.py": "fa3cc3eccbabac68359f9e5c18ac7725a8c6b9128b10707f58fee82ec31942bc"
+ },
+ "outputs_sha256": {
+  "common_events.csv": "06895e3277c2f6a67b1d67c6f0cb0f8a80145371d7455274e737f42fd6c98e16",
+  "equity.csv": "d48dd61652cb8d7ebc2e5f8107b01840137372f7f62220ddf0e23059081a9fa1",
+  "events.csv": "af6d3f6c857993aa1fd0f722af0270659f4f1c22bfe7e0bd22b4fa54069cde47",
+  "fills.csv": "c8f7bae393c1ab65825c7908589b46d6bc4ed41b95ccc6e22aac51d9f46ee74e",
+  "guard-manifest.json": "62fd7763f6b8e6454abe0e9c9e1b7f0c528b20d29fb92df1608d58963737f304",
+  "labels.csv": "23c465f9aa25f464644c82c87f38f934eaac7aa44fbd51e0bf7084276a9de0b0",
+  "matches.csv": "effe04de99f5420ad401649081609bb97cace6d95e53ca6a2ac68b636058515a",
+  "matches_overall.csv": "4ae12567379a58b8f846301b5af68e2efce834cf8d25b70b519aee25d5d4c059",
+  "metrics.json": "d8186af4224431167742421a256d531704bf9e5339998cc04549d552bf4cd5e5",
+  "pairs.csv": "a3c4aded1efa9ab94763ac915174270c66d11c0a2f38489e9325a291cb8192a9",
+  "segment_metrics.csv": "2b7894fbf13d27d62417c170ed7547a127c9c2fd112daa929b9fc834cf4b2db8",
+  "signals.csv": "4379440e6f79cf3aeea8e911674550a02ffc0afbcf311312371190f5a989f23d",
+  "trades.csv": "5606a56a38975b120fa4bd785ccb3d31578af9bb5d8d4d44fb177c315ae3e340"
+ },
+ "replay_lineage": "guarded replay (execution-guard-v1); earlier runs/replays exist; run_at see guard-manifest.json",
+ "wrapper": {
+  "wrapper_command": "/opt/anaconda3/bin/python3 /Users/dmiwu/Documents/QuantSkills/cta-causal-denoising/gold/execution-guard-v1/run_guarded.py",
+  "wrapper_cwd": "/Users/dmiwu/Documents/QuantSkills/cta-causal-denoising/gold/execution-guard-v1",
+  "guard_code_sha256": "a4ebd292a60d581cc912df74d8460e198815c6585cee308590d5fa75343a936a",
+  "wrapper_code_sha256": "7abe3d88af3f5363e97cec9a009e3c578c8f434e205fae30c22b3141f72df850",
+  "injection": "module-local GroupLedger replacement in loaded run_real module; global sys.modules untouched; no file modified"
+ }
+}

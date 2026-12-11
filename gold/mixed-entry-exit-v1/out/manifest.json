@@ -1,0 +1,62 @@
+{
+ "run_at": "2026-11-03T21:26:13+08:00",
+ "python": "Python 3.12.4",
+ "platform": "macOS-10.16-x86_64-i386-64bit",
+ "command": "python3 mixed-entry-exit-v1/run_mixed.py --outdir out",
+ "cwd": "/Users/dmiwu/Documents/QuantSkills/cta-causal-denoising/gold",
+ "entry_src_exit_src": {
+  "A_raw_raw": {
+   "entry": "raw",
+   "exit": "raw"
+  },
+  "B_kal_kal": {
+   "entry": "kalman",
+   "exit": "kalman"
+  },
+  "C_raw_kal": {
+   "entry": "raw",
+   "exit": "kalman"
+  },
+  "D_kal_raw": {
+   "entry": "kalman",
+   "exit": "raw"
+  }
+ },
+ "inputs": {
+  "configs/protocol.offline-frozen.md": "67765ce6839ec9af0987f9b933d2a5864e188be81a3d74236eef40589954bf63",
+  "configs/offline-machine.json": "8e08a44212917fbf0c8349e513c2185febc5766ba4189d5e31fdb6afdae1f18a",
+  "data/supplement/merged-contract-bars-v1.csv": "d76fc18aba4a41987a18f01c106a667ae2ed2a8d40d362deb093cb5ee9103574",
+  "data/supplement/mapped-candidate-bars-v2.csv": "f704ea5abcc95a85eaabb8f3bde19f05e4ff6ec2b7aa9bcd31c33dfbb455f457",
+  "data/main-contract-map.csv": "0c782acf038a0eb07125a0c5df8100d505ee194ec7b67f645ff2d5c066da371c",
+  "data/supplement/au-exchange-fees-by-date.csv": "6bb5f349f2bc20c88a7bf9e70d26d82a6be10d0a336d5c037cea5ec7a17d135b",
+  "reports/calendar-vs-map.csv": "8536d7ee8c0f34f8ad6021d0b16b0585882db407d7eed0052342df503dacaa5b",
+  "dev/cta_core/rules.py": "eae49047d601cfae7151eb77f02b09aebae89f35ac1f6114184efb6bd28f659f",
+  "dev/cta_core/kalman.py": "96a430c1904919498979d8daca9a73cff85b0867c8cae9fe07dd40533b3227df",
+  "dev/cta_core/labels.py": "41f5c5d35e443c8a00ea6bb1fe212d7d4cd27a12309891f20fe492ede927c8b8",
+  "backtest/runner.py": "3344282ec2551dc251bdd5a4ed6ec915a5e657f78a360d0c327a36e859d644be",
+  "backtest/run_real.py": "fa3cc3eccbabac68359f9e5c18ac7725a8c6b9128b10707f58fee82ec31942bc",
+  "backtest/out/trades.csv": "5606a56a38975b120fa4bd785ccb3d31578af9bb5d8d4d44fb177c315ae3e340",
+  "backtest/out/fills.csv": "c8f7bae393c1ab65825c7908589b46d6bc4ed41b95ccc6e22aac51d9f46ee74e",
+  "backtest/out/signals.csv": "4379440e6f79cf3aeea8e911674550a02ffc0afbcf311312371190f5a989f23d",
+  "backtest/out/equity.csv": "d48dd61652cb8d7ebc2e5f8107b01840137372f7f62220ddf0e23059081a9fa1"
+ },
+ "code_sha256": {
+  "runner_mixed.py": "85374b8ed82a1f5e8efe9d6281bfcc332cbe9ff3327d9cfcce2bc3b4f97d9110",
+  "run_mixed.py": "b87ae09b8e750a9e95900d1dc3128965cb7554cc254c256276472b277b469c46"
+ },
+ "single_run": true,
+ "no_post_result_tuning": true,
+ "primary_cost_only": true,
+ "outputs_sha256": {
+  "common_events.csv": "f6594ec5253d59c788634cdc677ec120456376d44ae1ae6644e29dd59595c95d",
+  "equity.csv": "af4bfb235304d58d45ec3e1f21b691c74aef0d0b4c2f546c60c84bdc0569d6dd",
+  "events.csv": "40db8c46a5ad651bd5b89fe447ac75dfa2d1e95374319e75e3b533f838feda34",
+  "false_breakout_by_group.csv": "8e2e23c592baa45116cccc51f4b6d1da5b3783a644bf67f15185053c65b7d9e8",
+  "fills.csv": "5f0729702dbd3974a7b505b68f9fd0d15ae61da06971feb02b95d66b4a5431d4",
+  "matches.csv": "e488b49b28367a66c659151dbf583ad83d4303bfe8399261d4e9d236ba9ebd95",
+  "metrics.json": "4f25ed5d923daae8c9756d97effc465368217509fd3a3a4ce373e633d4ad4662",
+  "segment_metrics.csv": "1214fc43092aa9f316b72a957f9ed77c3ca2027f5a8efef8548513c7ec0d42cb",
+  "signals.csv": "ed1b3f4b4013cc4d67c5e03bfb3d40a5b48cf58b3b39e574ad882687a87655f6",
+  "trades.csv": "856670f6a591e95215ba613d8af4959247336ee561a45c483eee7e0e640fe207"
+ }
+}

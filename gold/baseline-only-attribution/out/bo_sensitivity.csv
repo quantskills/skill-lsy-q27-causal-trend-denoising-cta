@@ -1,0 +1,7 @@
+scenario,class,gross_cny
+alt_noov_after_delayed,delayed_entry,-134620.0
+alt_noov_after_delayed,early_exit,31640.0
+alt_noov_after_delayed,undetermined,65300.0
+alt_multi_nearest,delayed_entry,-144440.0
+alt_multi_nearest,early_exit,25220.0
+alt_multi_nearest,undetermined,81540.0

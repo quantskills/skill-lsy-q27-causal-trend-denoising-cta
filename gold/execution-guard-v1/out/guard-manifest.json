@@ -1,0 +1,37 @@
+{
+ "batch": "execution-guard-v1",
+ "run_at": "2026-10-26T21:33:03+08:00",
+ "command": "/opt/anaconda3/bin/python3 /Users/dmiwu/Documents/QuantSkills/cta-causal-denoising/gold/execution-guard-v1/run_guarded.py",
+ "cwd": "/Users/dmiwu/Documents/QuantSkills/cta-causal-denoising/gold/execution-guard-v1",
+ "python": "3.12.4",
+ "wrapper_code_sha256": {
+  "run_guarded.py": "7abe3d88af3f5363e97cec9a009e3c578c8f434e205fae30c22b3141f72df850",
+  "guarded_runner.py": "a4ebd292a60d581cc912df74d8460e198815c6585cee308590d5fa75343a936a"
+ },
+ "driver_loaded_from": "/Users/dmiwu/Documents/QuantSkills/cta-causal-denoising/gold/backtest/run_real.py",
+ "driver_sha256": "fa3cc3eccbabac68359f9e5c18ac7725a8c6b9128b10707f58fee82ec31942bc",
+ "injection": "module-local: mod.GroupLedger <- bound GuardedGroupLedger subclass with expected_roll_first_bar; global sys.modules untouched; no file modified",
+ "expected_roll_first_bar": {
+  "20260114": {
+   "old": "2026-01-13 21:05:00",
+   "new": "2026-01-13 21:05:00"
+  },
+  "20260720": {
+   "old": "2026-07-17 21:05:00",
+   "new": "2026-07-17 21:05:00"
+  },
+  "20260914": {
+   "old": "2026-09-11 21:05:00",
+   "new": "2026-09-11 21:05:00"
+  },
+  "20260311": {
+   "old": "2026-03-10 21:05:00",
+   "new": "2026-03-10 21:05:00"
+  },
+  "20260520": {
+   "old": "2026-05-19 21:05:00",
+   "new": "2026-05-19 21:05:00"
+  }
+ },
+ "lineage_note": "本批为守卫版本的本次重放；此前已存在多次运行/重放，不作历史上仅运行一次的暗示。out/manifest.json 的 single_run 已更正为 False。"
+}

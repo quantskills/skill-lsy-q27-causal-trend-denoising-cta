@@ -1,0 +1,121 @@
+{
+  "generated_utc": "2026-11-08T14:53:48.851224Z",
+  "note": "只读清单; 原件未改动. 冻结规则: 20/60/10/120 通道/SMA/退出/预热, q=0.1 Kalman 局部水平, 单手, MULT=1000, TICK=0.02, 单边滑点1tick=20元, 信号bar收盘/下一bar开盘成交, 费×1 primary.",
+  "items": [
+    {
+      "path": "backtest/runner.py",
+      "sha256": "3344282ec2551dc251bdd5a4ed6ec915a5e657f78a360d0c327a36e859d644be",
+      "bytes": 20189,
+      "mtime_utc": "2026-10-26T02:16:27.536685Z",
+      "birth_utc": "2026-10-26T10:08:00.606378"
+    },
+    {
+      "path": "mixed-entry-exit-v1/runner_mixed.py",
+      "sha256": "85374b8ed82a1f5e8efe9d6281bfcc332cbe9ff3327d9cfcce2bc3b4f97d9110",
+      "bytes": 11707,
+      "mtime_utc": "2026-11-03T12:51:43.421702Z",
+      "birth_utc": "2026-11-03T20:51:43.420663"
+    },
+    {
+      "path": "dev/cta_core/kalman.py",
+      "sha256": "96a430c1904919498979d8daca9a73cff85b0867c8cae9fe07dd40533b3227df",
+      "bytes": 1126,
+      "mtime_utc": "2026-10-25T07:12:25.440354Z",
+      "birth_utc": "2026-10-25T15:12:09.030295"
+    },
+    {
+      "path": "dev/cta_core/labels.py",
+      "sha256": "41f5c5d35e443c8a00ea6bb1fe212d7d4cd27a12309891f20fe492ede927c8b8",
+      "bytes": 6709,
+      "mtime_utc": "2026-10-25T08:07:36.080548Z",
+      "birth_utc": "2026-10-25T15:58:34.338848"
+    },
+    {
+      "path": "mixed-entry-exit-v1/run_mixed.py",
+      "sha256": "b87ae09b8e750a9e95900d1dc3128965cb7554cc254c256276472b277b469c46",
+      "bytes": 18934,
+      "mtime_utc": "2026-11-03T13:26:08.804818Z",
+      "birth_utc": "2026-11-03T21:16:00.852484"
+    },
+    {
+      "path": "holdout-2025-v1/PROTOCOL-FREEZE-2025.md",
+      "sha256": "748003cb64dc10ccb3d2fffe1132dbe64513887aad099656fd3015b1663a7cdf",
+      "bytes": 6835,
+      "mtime_utc": "2026-11-03T13:41:35.738719Z",
+      "birth_utc": "2026-11-03T21:41:35.736277"
+    },
+    {
+      "path": "data/main-contract-map.csv",
+      "sha256": "0c782acf038a0eb07125a0c5df8100d505ee194ec7b67f645ff2d5c066da371c",
+      "bytes": 6209,
+      "mtime_utc": "2026-10-25T06:31:08.669616Z",
+      "birth_utc": "2026-10-25T14:26:21.381528"
+    },
+    {
+      "path": "data/supplement/au-exchange-fees-by-date.csv",
+      "sha256": "6bb5f349f2bc20c88a7bf9e70d26d82a6be10d0a336d5c037cea5ec7a17d135b",
+      "bytes": 116674,
+      "mtime_utc": "2026-10-25T12:46:43.558179Z",
+      "birth_utc": "2026-10-25T20:37:15.187204"
+    },
+    {
+      "path": "data/supplement/merged-contract-bars-v1.csv",
+      "sha256": "d76fc18aba4a41987a18f01c106a667ae2ed2a8d40d362deb093cb5ee9103574",
+      "bytes": 2507117,
+      "mtime_utc": "2026-10-26T01:35:25.275478Z",
+      "birth_utc": "2026-10-25T20:48:45.425976"
+    },
+    {
+      "path": "data/supplement/mapped-candidate-bars-v2.csv",
+      "sha256": "f704ea5abcc95a85eaabb8f3bde19f05e4ff6ec2b7aa9bcd31c33dfbb455f457",
+      "bytes": 2187180,
+      "mtime_utc": "2026-10-26T01:35:25.701055Z",
+      "birth_utc": "2026-10-25T20:48:45.560072"
+    },
+    {
+      "path": "holdout-2025-v1/run_holdout_2025.py",
+      "sha256": "88aa90ffffaa41830b7b1473508d0106333d9c100d47ffbe0b2812c960c6ecc9",
+      "bytes": 14320,
+      "mtime_utc": "2026-11-03T16:05:23.045716Z",
+      "birth_utc": "2026-11-03T23:36:01.835222"
+    },
+    {
+      "path": "holdout-2025-v1/data-2025/merged-contract-bars-2025.csv",
+      "sha256": "cf020ec4733de0fa3192f1cbb33a617d70f54e81ff429d77ceda184cb29c4468",
+      "bytes": 2639984,
+      "mtime_utc": "2026-11-03T15:34:04.365773Z",
+      "birth_utc": "2026-11-03T23:29:24.409750"
+    },
+    {
+      "path": "holdout-2025-v1/data-2025/main-contract-map-2025.csv",
+      "sha256": "70666f1c8f0f8d1d19bad72402f64cf5b6e56d98112e35bf6c62a7f84b57309d",
+      "bytes": 7809,
+      "mtime_utc": "2026-11-03T15:34:04.638344Z",
+      "birth_utc": "2026-11-03T23:30:58.595671"
+    },
+    {
+      "path": "holdout-2025-v1/data-2025/au-exchange-fees-by-date-2025.csv",
+      "sha256": "1792b604698e49ad73b57818c331e60fc3fd697a7039bee82dc2f53ed1ca515b",
+      "bytes": 35770,
+      "mtime_utc": "2026-11-03T14:20:09.495508Z",
+      "birth_utc": "2026-11-03T22:20:09.494111"
+    },
+    {
+      "path": "evidence/posthoc-2026/manifest-posthoc.csv",
+      "sha256": "adcd97aa6a3f5e68271f2d934efa653a4b54994526fd2a85cc1a8c0764ba5173",
+      "bytes": 767,
+      "mtime_utc": "2026-11-04T01:34:33.580208Z",
+      "birth_utc": "2026-11-04T09:34:33.579960"
+    },
+    {
+      "path": "posthoc-2026/run_posthoc_2026.py",
+      "sha256": "330476fd024b7cfe39503055ebfab2717e06cd442f8138ce90bb03523440eddc",
+      "bytes": 15003,
+      "mtime_utc": "2026-11-04T01:42:35.905689Z",
+      "birth_utc": "2026-11-04T09:36:13.108034"
+    }
+  ],
+  "missing": [
+    "mixed-entry-exit-v1/REPORT.md"
+  ]
+}

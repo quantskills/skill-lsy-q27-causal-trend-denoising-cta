@@ -1,0 +1,42 @@
+{
+  "actor": "Codex external independent delivery observer",
+  "at": "2026-10-25T14:47:31.877522+08:00",
+  "raw_input_caches_checked": 40,
+  "clean_bars_all_contracts_including_warmup_overlap": 23704,
+  "active_mapped_observed_bars": 20551,
+  "core_prices_match_raw": true,
+  "unique_clean_keys": true,
+  "ohlc_and_tick_checks": "pass",
+  "identical_core_duplicate_groups": 571,
+  "conflicting_core_groups": 0,
+  "mapping_days": 193,
+  "latest_dominant": "AU2612.SHF",
+  "coverage": {
+    "FIRST_DAY_NO_PRIOR_MAPPING": 1,
+    "OK": 181,
+    "DAY_SESSION_ONLY_HOLIDAY_PENDING_VERIFY": 6,
+    "PARTIAL_ANOMALY": 3,
+    "MISSING": 2
+  },
+  "rolls_checked": 5,
+  "wide_bars_pending_independent_validation": [
+    {
+      "symbol": "AU2606.SHF",
+      "datetime": "2026-05-19 21:05:00",
+      "low": "830.52",
+      "high": "998.74"
+    },
+    {
+      "symbol": "AU2604.SHF",
+      "datetime": "2026-01-29 23:20:00",
+      "low": "1147",
+      "high": "1217.16"
+    }
+  ],
+  "manifest_hash_entries_verified": 68,
+  "index_entries_verified": 68,
+  "offline_replay": "11/11 derived files byte-identical after audit-column fix",
+  "strategy_backtests_run": false,
+  "orders_submitted": false,
+  "research_status": "DRAFT; fees, mapping publication/revisions, holiday calendar and gaps unresolved"
+}

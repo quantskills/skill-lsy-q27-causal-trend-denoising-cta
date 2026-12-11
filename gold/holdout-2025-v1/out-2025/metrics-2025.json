@@ -1,0 +1,243 @@
+{
+  "initial_cny": 1000000.0,
+  "warmup_verification": {
+    "pre_2024_bars_total": 888,
+    "pre_2024_bars_by_contract": {
+      "AU2504.SHF": 888
+    },
+    "first_eval_day_bars_available": 1044,
+    "warmup_required": 120,
+    "preheat_sufficient": true,
+    "day1_20250102_unmapped": {
+      "bars_in_timeline_state_only": 45,
+      "reason": "首日 pit 留空 → 不映射（冻结 2026 输入逐字节证实的约定:candidate 不含首日 bar；首日 bar 仅更新引擎状态/预热，不产生权益行与 t 索引）；信号自 active_window 首日(首个非空 pit=20250103) 起"
+    },
+    "group_firsts": {
+      "A_raw_raw": {
+        "first_signal": "2025-01-02 21:05:00",
+        "first_signal_td": "20250103",
+        "first_fill": "2025-01-02 21:10:00",
+        "n_signals": 1992,
+        "n_fills": 2000
+      },
+      "C_raw_kal": {
+        "first_signal": "2025-01-02 21:05:00",
+        "first_signal_td": "20250103",
+        "first_fill": "2025-01-02 21:10:00",
+        "n_signals": 1760,
+        "n_fills": 1766
+      }
+    }
+  },
+  "max_drawdown": {
+    "A_raw_raw": {
+      "max_dd_cny": 115730.0,
+      "max_dd_pct_of_preceding_peak": 0.107394,
+      "peak_before_trough": "2025-11-13T01:40:00",
+      "trough": "2025-12-11T22:20:00",
+      "peak_equity": 1077618.0,
+      "note": "回撤口径 = 盯市权益(含费用滑点)相对其前运行峰值",
+      "by_quarter": {
+        "Q1": {
+          "max_dd_cny": 30460.0,
+          "max_dd_pct_of_peak": 0.030288
+        },
+        "Q2": {
+          "max_dd_cny": 79880.0,
+          "max_dd_pct_of_peak": 0.075757
+        },
+        "Q3": {
+          "max_dd_cny": 30740.0,
+          "max_dd_pct_of_peak": 0.031117
+        },
+        "Q4": {
+          "max_dd_cny": 115730.0,
+          "max_dd_pct_of_peak": 0.107394
+        }
+      }
+    },
+    "C_raw_kal": {
+      "max_dd_cny": 105400.0,
+      "max_dd_pct_of_preceding_peak": 0.103089,
+      "peak_before_trough": "2025-04-23T22:10:00",
+      "trough": "2025-08-19T21:45:00",
+      "peak_equity": 1022414.0,
+      "note": "回撤口径 = 盯市权益(含费用滑点)相对其前运行峰值",
+      "by_quarter": {
+        "Q1": {
+          "max_dd_cny": 57774.0,
+          "max_dd_pct_of_peak": 0.057637
+        },
+        "Q2": {
+          "max_dd_cny": 105220.0,
+          "max_dd_pct_of_peak": 0.102913
+        },
+        "Q3": {
+          "max_dd_cny": 26400.0,
+          "max_dd_pct_of_peak": 0.027546
+        },
+        "Q4": {
+          "max_dd_cny": 77500.0,
+          "max_dd_pct_of_peak": 0.072512
+        }
+      }
+    }
+  },
+  "bar_exposure": {
+    "A_raw_raw": {
+      "bars_total": 26532,
+      "bars_long": 9959,
+      "bars_short": 7134,
+      "exposure_pct": 0.644241,
+      "by_quarter": {
+        "Q1": {
+          "bars": 6150,
+          "long": 2385,
+          "short": 1529,
+          "exposure_pct": 0.636423
+        },
+        "Q2": {
+          "bars": 6462,
+          "long": 2246,
+          "short": 1887,
+          "exposure_pct": 0.639585
+        },
+        "Q3": {
+          "bars": 7326,
+          "long": 2659,
+          "short": 1957,
+          "exposure_pct": 0.630085
+        },
+        "Q4": {
+          "bars": 6594,
+          "long": 2669,
+          "short": 1761,
+          "exposure_pct": 0.671823
+        }
+      }
+    },
+    "C_raw_kal": {
+      "bars_total": 26532,
+      "bars_long": 10940,
+      "bars_short": 7736,
+      "exposure_pct": 0.703905,
+      "by_quarter": {
+        "Q1": {
+          "bars": 6150,
+          "long": 2730,
+          "short": 1611,
+          "exposure_pct": 0.705854
+        },
+        "Q2": {
+          "bars": 6462,
+          "long": 2483,
+          "short": 2094,
+          "exposure_pct": 0.708295
+        },
+        "Q3": {
+          "bars": 7326,
+          "long": 2918,
+          "short": 2202,
+          "exposure_pct": 0.698881
+        },
+        "Q4": {
+          "bars": 6594,
+          "long": 2809,
+          "short": 1829,
+          "exposure_pct": 0.703367
+        }
+      }
+    }
+  },
+  "pnl": {
+    "A_raw_raw": {
+      "gross_raw_pnl": 85420.0,
+      "net_after_costs": 23548.0,
+      "fees": 21872.0,
+      "slippage": 40000.0,
+      "open_final_positions": 0,
+      "check": true
+    },
+    "C_raw_kal": {
+      "gross_raw_pnl": 122220.0,
+      "net_after_costs": 67144.0,
+      "fees": 19756.0,
+      "slippage": 35320.0,
+      "open_final_positions": 0,
+      "check": true
+    }
+  },
+  "events": {
+    "definition": {
+      "baseline_events": "A_raw_raw 入场事件(信号bar收盘,每根bar至多一个pending)",
+      "match": "同一 (contract,segment) 内按 t 索引: C 事件匹配其后首个未匹配A事件",
+      "lag": "匹配对 t 之差(C_t - A_t), bar 数",
+      "false_breakout": "入场后 t+1..t+5 任一 close 回穿/触及入场通道边界(long: C<=B; short: C>=B, 等号计入) → 假突破成立; 5根均未回穿记 NO_RETURN; 未来不足5根或跨换月→UNEVALUABLE",
+      "interpretation_limits": "匹配只是事件对账(C 事件在窗内匹配 A 事件),不是滤波过滤的证据; NO_RETURN(未回穿)不是真突破证明,仅表示5根窗口内未被证伪",
+      "segmentation": "(contract,segment) 独立分组, 禁止跨段混用 t"
+    },
+    "baseline_entry_events_A": 996,
+    "C_entry_events": 880,
+    "labels_summary": {
+      "n_events": 996,
+      "evaluable": 995,
+      "unevaluable": 1,
+      "false_breakout": 483,
+      "no_return": 512,
+      "false_rate": 0.48542713567839196
+    },
+    "matches_by_quarter": {
+      "Q1": {
+        "n_match": 203,
+        "n_baseline": 238,
+        "n_group": 215,
+        "coverage": 0.8529411764705882,
+        "median_lag": 0.0,
+        "p90_lag": 0.8000000000000114
+      },
+      "Q2": {
+        "n_match": 195,
+        "n_baseline": 235,
+        "n_group": 204,
+        "coverage": 0.8297872340425532,
+        "median_lag": 0.0,
+        "p90_lag": 0.0
+      },
+      "Q3": {
+        "n_match": 240,
+        "n_baseline": 292,
+        "n_group": 252,
+        "coverage": 0.821917808219178,
+        "median_lag": 0.0,
+        "p90_lag": 1.0
+      },
+      "Q4": {
+        "n_match": 200,
+        "n_baseline": 231,
+        "n_group": 209,
+        "coverage": 0.8658008658008658,
+        "median_lag": 0.0,
+        "p90_lag": 0.0
+      }
+    },
+    "false_breakout_x_match": {
+      "false_matched": 395,
+      "false_unmatched": 88,
+      "noreturn_matched": 442,
+      "noreturn_unmatched": 70,
+      "uneval_matched": 1,
+      "uneval_unmatched": 0,
+      "n_events_by_quarter": {
+        "Q1": 238,
+        "Q2": 235,
+        "Q3": 292,
+        "Q4": 231
+      }
+    }
+  },
+  "C_minus_A": {
+    "net_after_costs": 43596.0,
+    "gross_raw": 36800.0,
+    "max_dd_cny": -10330.0
+  }
+}

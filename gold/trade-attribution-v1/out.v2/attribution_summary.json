@@ -1,0 +1,23 @@
+{
+ "s1_segments": {
+  "dev": 34490.0,
+  "test1": 14830.0,
+  "test2": -13460.0,
+  "test3": -25300.0
+ },
+ "tests_net": -23930.0,
+ "overall_net": 10560.0,
+ "s3_categories": {
+  "open_to_close|both_flat": 0.0,
+  "close_to_open|both_flat": 0.0,
+  "open_to_close|same_position": 0.0,
+  "close_to_open|same_position": 0.0,
+  "open_to_close|filtered_only": -8840.0,
+  "close_to_open|filtered_only": -43940.0,
+  "open_to_close|baseline_only": -34220.0,
+  "close_to_open|baseline_only": 96440.0,
+  "open_to_close|opposite": -4480.0,
+  "close_to_open|opposite": -240.0
+ },
+ "fails": []
+}

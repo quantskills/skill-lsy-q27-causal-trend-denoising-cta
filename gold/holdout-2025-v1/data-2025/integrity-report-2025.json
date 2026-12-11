@@ -1,0 +1,75 @@
+{
+  "status": "PASS",
+  "notice_source": {
+    "url": "https://www.shfe.com.cn/publicnotice/notice/202412/t20241223_824109.html",
+    "sha256": "b8e86de734f3491017d646f09fa1e8c3be9ed23a446cb9013f001e554167498c",
+    "doc_no": "〔2024〕204号",
+    "publish_date": "2024-12-23"
+  },
+  "official_no_night_evenings": {
+    "20241231": "元旦",
+    "20250127": "春节",
+    "20250403": "清明节",
+    "20250430": "劳动节",
+    "20250530": "端午节",
+    "20250930": "国庆节、中秋节"
+  },
+  "windows_checked": 298,
+  "dayonly_windows_notice_verified": [
+    {
+      "contract": "AU2504.SHF",
+      "trading_date": "20250102",
+      "holiday": "元旦",
+      "no_night_evening": "20241231"
+    },
+    {
+      "contract": "AU2504.SHF",
+      "trading_date": "20250205",
+      "holiday": "春节",
+      "no_night_evening": "20250127"
+    },
+    {
+      "contract": "AU2506.SHF",
+      "trading_date": "20250407",
+      "holiday": "清明节",
+      "no_night_evening": "20250403"
+    },
+    {
+      "contract": "AU2506.SHF",
+      "trading_date": "20250506",
+      "holiday": "劳动节",
+      "no_night_evening": "20250430"
+    },
+    {
+      "contract": "AU2508.SHF",
+      "trading_date": "20250506",
+      "holiday": "劳动节",
+      "no_night_evening": "20250430"
+    },
+    {
+      "contract": "AU2508.SHF",
+      "trading_date": "20250603",
+      "holiday": "端午节",
+      "no_night_evening": "20250530"
+    },
+    {
+      "contract": "AU2512.SHF",
+      "trading_date": "20251009",
+      "holiday": "国庆节、中秋节",
+      "no_night_evening": "20250930"
+    }
+  ],
+  "rolls": {
+    "20250228": "AU2504.SHF->AU2506.SHF",
+    "20250506": "AU2506.SHF->AU2508.SHF",
+    "20250630": "AU2508.SHF->AU2510.SHF",
+    "20250901": "AU2510.SHF->AU2512.SHF",
+    "20251114": "AU2512.SHF->AU2602.SHF"
+  },
+  "natural_dates_all_trading_days": true,
+  "friday_night_extends_to_saturday": {
+    "description": "周一交易日的夜盘凌晨块(00:00-02:30)自然日期为周六——交易所夜盘自周五傍晚正常跨至周六凌晨，属正常自然时间（前一交易日+1日历日），非供应商异常",
+    "saturday_midnight_blocks_observed": 49
+  },
+  "fails": []
+}

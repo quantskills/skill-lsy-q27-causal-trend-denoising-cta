@@ -1,0 +1,67 @@
+{
+ "machine": "offline-backtest-frozen",
+ "recorded_at": "2026-10-26T09:53:47+08:00",
+ "python": "/opt/anaconda3/bin/python3",
+ "python_version_command": "python3 --version",
+ "platform": "darwin (local QuantStudio session)",
+ "workspace": "cta-causal-denoising/gold",
+ "paths": {
+  "price_source": "data/supplement/merged-contract-bars-v1.csv",
+  "candidate_view": "data/supplement/mapped-candidate-bars-v2.csv",
+  "mapping": "data/main-contract-map.csv",
+  "calendar": "reports/calendar-vs-map.csv",
+  "fees": "data/supplement/au-exchange-fees-by-date.csv",
+  "core": "dev/cta_core",
+  "protocol_frozen": "configs/protocol.offline-frozen.md",
+  "outputs": "backtest/out"
+ },
+ "strategy": {
+  "channel": 20,
+  "sma": 60,
+  "exit_channel": 10,
+  "warmup": 120,
+  "kalman_q": 0.1,
+  "roll_effective_days": [
+   "20260114",
+   "20260311",
+   "20260520",
+   "20260720",
+   "20260914"
+  ],
+  "splits": {
+   "dev": [
+    "20260105",
+    "20260430"
+   ],
+   "test1": [
+    "20260506",
+    "20260629"
+   ],
+   "test2": [
+    "20260630",
+    "20260821"
+   ],
+   "test3": [
+    "20260824",
+    "20261023"
+   ]
+  }
+ },
+ "costs": {
+  "multiplier": 1000,
+  "tick_size": 0.02,
+  "tick_value_cny": 20,
+  "primary_slip_ticks": 1,
+  "sensitivities": [
+   "no_slip",
+   "slip_2tick",
+   "fee_x1.5"
+  ]
+ },
+ "account": {
+  "initial_cny": 1000000,
+  "order_size_lots": 1,
+  "note": "固定名义口径,非保证金杠杆收益"
+ },
+ "run_policy": "合成测试RED→GREEN + 旧76测试回归通过后,真实全窗口仅运行一次,禁止按结果调参"
+}

@@ -1,0 +1,90 @@
+{
+ "run_at": "2026-10-26T10:21:39+08:00",
+ "python": "Python 3.12.4",
+ "platform": "macOS-10.16-x86_64-i386-64bit",
+ "command": "python3 backtest/run_real.py",
+ "cwd": "/Users/dmiwu/Documents/QuantSkills/cta-causal-denoising/gold",
+ "inputs": {
+  "configs/protocol.offline-frozen.md": "67765ce6839ec9af0987f9b933d2a5864e188be81a3d74236eef40589954bf63",
+  "configs/offline-machine.json": "8e08a44212917fbf0c8349e513c2185febc5766ba4189d5e31fdb6afdae1f18a",
+  "data/supplement/merged-contract-bars-v1.csv": "d76fc18aba4a41987a18f01c106a667ae2ed2a8d40d362deb093cb5ee9103574",
+  "data/supplement/mapped-candidate-bars-v2.csv": "f704ea5abcc95a85eaabb8f3bde19f05e4ff6ec2b7aa9bcd31c33dfbb455f457",
+  "data/main-contract-map.csv": "0c782acf038a0eb07125a0c5df8100d505ee194ec7b67f645ff2d5c066da371c",
+  "data/supplement/au-exchange-fees-by-date.csv": "6bb5f349f2bc20c88a7bf9e70d26d82a6be10d0a336d5c037cea5ec7a17d135b",
+  "dev/cta_core/rules.py": "eae49047d601cfae7151eb77f02b09aebae89f35ac1f6114184efb6bd28f659f",
+  "dev/cta_core/kalman.py": "96a430c1904919498979d8daca9a73cff85b0867c8cae9fe07dd40533b3227df",
+  "dev/cta_core/labels.py": "41f5c5d35e443c8a00ea6bb1fe212d7d4cd27a12309891f20fe492ede927c8b8",
+  "backtest/runner.py": "3344282ec2551dc251bdd5a4ed6ec915a5e657f78a360d0c327a36e859d644be",
+  "backtest/run_real.py": "bce11b9126f10999f569345c397dd327c9cf29bc21e204883c38dc3d4b5c86a8"
+ },
+ "ranges": {
+  "merged_rows": 24069,
+  "candidate_rows": 20916,
+  "mapped_days": 192,
+  "splits": [
+   [
+    "dev",
+    "20260105",
+    "20260430"
+   ],
+   [
+    "test1",
+    "20260506",
+    "20260629"
+   ],
+   [
+    "test2",
+    "20260630",
+    "20260821"
+   ],
+   [
+    "test3",
+    "20260824",
+    "20261023"
+   ]
+  ],
+  "roll_plan": {
+   "20260114": [
+    "AU2602.SHF",
+    "AU2604.SHF"
+   ],
+   "20260311": [
+    "AU2604.SHF",
+    "AU2606.SHF"
+   ],
+   "20260520": [
+    "AU2606.SHF",
+    "AU2608.SHF"
+   ],
+   "20260720": [
+    "AU2608.SHF",
+    "AU2610.SHF"
+   ],
+   "20260914": [
+    "AU2610.SHF",
+    "AU2612.SHF"
+   ]
+  },
+  "wide_bars": [
+   [
+    "AU2604",
+    "2026-01-29 23:20"
+   ],
+   [
+    "AU2606",
+    "2026-05-19 21:05"
+   ]
+  ]
+ },
+ "outputs": [
+  "equity.csv",
+  "fills.csv",
+  "labels.csv",
+  "matches.csv",
+  "metrics.json",
+  "signals.csv",
+  "trades.csv"
+ ],
+ "single_run": true,
+ "no_post_result_tuning": true
+}

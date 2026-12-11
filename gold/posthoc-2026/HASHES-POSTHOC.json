@@ -1,0 +1,23 @@
+{
+  "posthoc-2026/POSTHOC-REPORT.md": "12ec6d73512ee878f51cf0e7dcf17267f6127191d9e6945d381b36a74e6e8128",
+  "posthoc-2026/run_posthoc_2026.py": "330476fd024b7cfe39503055ebfab2717e06cd442f8138ce90bb03523440eddc",
+  "posthoc-2026/out/posthoc-summary.json": "0323fdea4abf800f4c54648e23e845095b884dc6e4e3fb49ce5dcc173008710e",
+  "evidence/posthoc-2026/manifest-posthoc.csv": "adcd97aa6a3f5e68271f2d934efa653a4b54994526fd2a85cc1a8c0764ba5173",
+  "evidence/posthoc-2026/raw/calendar-SH-20261019-20261113.json": "a814163faad0bedb80b12b93c8b8fae5a330149cc045b37b29d5ad703e7f3d6e",
+  "evidence/posthoc-2026/raw/dominant-20261019-20261104.json": "48642a6f658dabffc515a3bd53849dc06ee12af040d4ed6a14a97877645eb767",
+  "evidence/posthoc-2026/raw/min5m-cache/AU2612__20261026__20261026.json": "115ae2f460578849c55a1120c42224bfb6aa29fae1eba8c775764b76e87eefdf",
+  "evidence/posthoc-2026/raw/min5m-cache/AU2612__20261027__20261028.json": "4adf49bf72de64f63ad98b4fb95a56443791f32ab76a2be80d1e51235d1b8172",
+  "evidence/posthoc-2026/raw/min5m-cache/AU2612__20261029__20261030.json": "0ee0e7654493f78329a440a08a315ff757235276189b21410385ec9121aee65f",
+  "evidence/posthoc-2026/raw/min5m-cache/AU2612__20261102__20261103.json": "5b35738e92278c911e5f7124653c3ecc2a31d18bb052b8ec5c90253ef3c3fc8e",
+  "evidence/posthoc-2026/raw/shfe-fees/Settlement20261026.dat": "ecfaf5ebd0568f60559c8959869ba3240339689a94d3b85296fc4f6bcd3c810e",
+  "evidence/posthoc-2026/raw/shfe-fees/Settlement20261027.dat": "a31e31a5c94dc02eb97975c70135be7d6c4ad5cf8a28494018155d180dfa3253",
+  "evidence/posthoc-2026/raw/shfe-fees/Settlement20261028.dat": "dd2b7a7c9a04f57c2248be8aee7b937c7a10c8c2288985174855c09be5f0ceec",
+  "evidence/posthoc-2026/raw/shfe-fees/Settlement20261029.dat": "68e042a35ced37159ce232a9dc27efca735faa05e1af6c8620fd8c9efdc2eccd",
+  "evidence/posthoc-2026/raw/shfe-fees/Settlement20261030.dat": "7013f4e1cb6d14fb7f83bce3bcb4fd438250755158f0c4f3e3b448820d6867ee",
+  "evidence/posthoc-2026/raw/shfe-fees/Settlement20261102.dat": "3487e934481918543fa81aa0565a18d14d30d30b0def2f3c3128734a5e65e16d",
+  "evidence/posthoc-2026/raw/shfe-fees/Settlement20261103.dat": "f7bc4404bc241a0682c14162332748c634fbbe0da500d3eb604a289dd1ac1966",
+  "freeze-audit/STEP-STATUS.md": "d357d60e3de0e740d0ea434aeac1418e22374aa9cef06af5e7ce48b1e654a48c",
+  "freeze-audit/step1-freeze-manifest.json": "ba18daede9dab84282f29e70bdfb50e6dad711eca9959eb9327c012e350d79f0",
+  "posthoc-2026/daily_paired.py": "9836a602ae4b21e055c73aa2e8c2fc69b0abafb61b5b7de17c98c84045809688",
+  "posthoc-2026/out/daily-paired.json": "04d872b0b3614a7001e071fc9823ff4f5b537f453579c633dd2d08a6932d3626"
+}

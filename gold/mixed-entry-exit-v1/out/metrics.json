@@ -1,0 +1,139 @@
+{
+ "groups": [
+  {
+   "group": "A_raw_raw",
+   "entry_src": "raw",
+   "exit_src": "raw",
+   "n_signals": 1519,
+   "n_fills": 1524,
+   "n_trades_closed": 762,
+   "n_roll_legs": 6,
+   "n_cancelled_pending": 0,
+   "n_pending_final": 1,
+   "realized_raw_gross_cny": 79980.0,
+   "fees_cny": 16030.0,
+   "slippage_cny": 30480.0,
+   "net_realized_cny": 33470.0,
+   "final_equity_cny": 1033470.0,
+   "max_drawdown_cny": 380740.0,
+   "exposure_bar_fraction": {
+    "dev": 0.617534,
+    "test1": 0.622124,
+    "test2": 0.626473,
+    "test3": 0.631403
+   },
+   "segment_pnls_cny": {
+    "dev": -134900.0,
+    "test1": 28500.0,
+    "test2": 82690.0,
+    "test3": 57180.0
+   },
+   "open_final_positions": 0
+  },
+  {
+   "group": "B_kal_kal",
+   "entry_src": "kalman",
+   "exit_src": "kalman",
+   "n_signals": 1314,
+   "n_fills": 1320,
+   "n_trades_closed": 660,
+   "n_roll_legs": 6,
+   "n_cancelled_pending": 0,
+   "n_pending_final": 0,
+   "realized_raw_gross_cny": 84700.0,
+   "fees_cny": 14270.0,
+   "slippage_cny": 26400.0,
+   "net_realized_cny": 44030.0,
+   "final_equity_cny": 1044030.0,
+   "max_drawdown_cny": 328780.0,
+   "exposure_bar_fraction": {
+    "dev": 0.6421,
+    "test1": 0.652227,
+    "test2": 0.636175,
+    "test3": 0.67167
+   },
+   "segment_pnls_cny": {
+    "dev": -100410.0,
+    "test1": 43330.0,
+    "test2": 69230.0,
+    "test3": 31880.0
+   },
+   "open_final_positions": 0
+  },
+  {
+   "group": "C_raw_kal",
+   "entry_src": "raw",
+   "exit_src": "kalman",
+   "n_signals": 1373,
+   "n_fills": 1378,
+   "n_trades_closed": 689,
+   "n_roll_legs": 6,
+   "n_cancelled_pending": 0,
+   "n_pending_final": 1,
+   "realized_raw_gross_cny": 97740.0,
+   "fees_cny": 14980.0,
+   "slippage_cny": 27560.0,
+   "net_realized_cny": 55200.0,
+   "final_equity_cny": 1055200.0,
+   "max_drawdown_cny": 349640.0,
+   "exposure_bar_fraction": {
+    "dev": 0.678107,
+    "test1": 0.684288,
+    "test2": 0.684685,
+    "test3": 0.70193
+   },
+   "segment_pnls_cny": {
+    "dev": -141410.0,
+    "test1": 37290.0,
+    "test2": 85800.0,
+    "test3": 73520.0
+   },
+   "open_final_positions": 0
+  },
+  {
+   "group": "D_kal_raw",
+   "entry_src": "kalman",
+   "exit_src": "raw",
+   "n_signals": 1472,
+   "n_fills": 1478,
+   "n_trades_closed": 739,
+   "n_roll_legs": 6,
+   "n_cancelled_pending": 0,
+   "n_pending_final": 0,
+   "realized_raw_gross_cny": 63180.0,
+   "fees_cny": 15470.0,
+   "slippage_cny": 29560.0,
+   "net_realized_cny": 18150.0,
+   "final_equity_cny": 1018150.0,
+   "max_drawdown_cny": 363580.0,
+   "exposure_bar_fraction": {
+    "dev": 0.573338,
+    "test1": 0.582232,
+    "test2": 0.574498,
+    "test3": 0.603288
+   },
+   "segment_pnls_cny": {
+    "dev": -90100.0,
+    "test1": 28880.0,
+    "test2": 70570.0,
+    "test3": 8800.0
+   },
+   "open_final_positions": 0
+  }
+ ],
+ "labels_reference": {
+  "n_events": 760,
+  "evaluable": 759,
+  "unevaluable": 1,
+  "false_breakout": 387,
+  "no_return": 372,
+  "false_rate": 0.5098814229249012
+ },
+ "notes": {
+  "mapping": "shift(1)代理映射, 非PIT",
+  "fee_basis": "交易所历史基础费×1; 单边1tick滑点; 平今按同trading_date",
+  "common_reference_events": "A组入场事件(与冻结baseline逐笔对齐)",
+  "dev_is_exploratory": "全部已看时段为探索性诊断, 不称新OOS",
+  "final_position": "按最后rawclose盯市, 不隐含平仓费"
+ }
+}

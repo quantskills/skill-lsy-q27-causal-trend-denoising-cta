@@ -1,0 +1,80 @@
+{
+  "A_raw_raw": {
+    "Q1": {
+      "end_equity": 988378.0,
+      "seg_net": -11622.0,
+      "bars": 6150,
+      "first_td": "20250103",
+      "last_td": "20250331"
+    },
+    "Q2": {
+      "end_equity": 983538.0,
+      "seg_net": -4840.0,
+      "bars": 6462,
+      "first_td": "20250401",
+      "last_td": "20250630"
+    },
+    "Q3": {
+      "end_equity": 988158.0,
+      "seg_net": 4620.0,
+      "bars": 7326,
+      "first_td": "20250701",
+      "last_td": "20250930"
+    },
+    "Q4": {
+      "end_equity": 1023548.0,
+      "seg_net": 35390.0,
+      "bars": 6594,
+      "first_td": "20251009",
+      "last_td": "20251231"
+    },
+    "trades": {
+      "closed": 1000,
+      "wins": 356,
+      "win_rate": 0.356,
+      "sum_net": 23548.0,
+      "fees": 21872.0,
+      "slip": 40000.0,
+      "open_final": 0
+    }
+  },
+  "C_raw_kal": {
+    "Q1": {
+      "end_equity": 960854.0,
+      "seg_net": -39146.0,
+      "bars": 6150,
+      "first_td": "20250103",
+      "last_td": "20250331"
+    },
+    "Q2": {
+      "end_equity": 930054.0,
+      "seg_net": -30800.0,
+      "bars": 6462,
+      "first_td": "20250401",
+      "last_td": "20250630"
+    },
+    "Q3": {
+      "end_equity": 949354.0,
+      "seg_net": 19300.0,
+      "bars": 7326,
+      "first_td": "20250701",
+      "last_td": "20250930"
+    },
+    "Q4": {
+      "end_equity": 1067144.0,
+      "seg_net": 117790.0,
+      "bars": 6594,
+      "first_td": "20251009",
+      "last_td": "20251231"
+    },
+    "trades": {
+      "closed": 883,
+      "wins": 327,
+      "win_rate": 0.3703,
+      "sum_net": 67144.0,
+      "fees": 19756.0,
+      "slip": 35320.0,
+      "open_final": 0
+    }
+  }
+}

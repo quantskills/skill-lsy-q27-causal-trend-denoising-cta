@@ -1,0 +1,18 @@
+path,sha256,bytes,provenance
+evidence/platform/input-001.md,04c88266e402c4e202301e1493ed235df8f03eacd26f808df3050106cac77fb2,5610,external observer export/snapshot; see native-export-meta and observer-corrections
+evidence/platform/native-events.jsonl,32290a88423865662e77e02a5f2c965ef9590e276055a63fd70cc548c68389b4,2740816,external observer export/snapshot; see native-export-meta and observer-corrections
+evidence/platform/native-export-meta.json,6f1508aa64cb39c9745218c121b5d10a7fcdf7bc403adce6f320cd5253091b04,688,external observer export/snapshot; see native-export-meta and observer-corrections
+evidence/platform/observer-corrections.json,b482f3ee74b9c058b3d9e26c0f805675002e48919861ccc502d1dba302495820,1389,external observer export/snapshot; see native-export-meta and observer-corrections
+evidence/platform/platform-gold-final.jpg,d93b84617a0c281a6ad3ab5454bf1b62c5f7e1afdfccb3c7c2e3c52baa46750e,148588,external observer export/snapshot; see native-export-meta and observer-corrections
+evidence/platform/platform-originals/configs/protocol.draft.md,2f572ac58e425571a0f0dd7046639cf7f6275125d58acad0d332823ccadb933f,8364,external observer export/snapshot; see native-export-meta and observer-corrections
+evidence/platform/platform-originals/reports/preparation-report.md,9ba47e9d6cd5db33ef19f608b98ff7697936a478c3e9c92c0d56f0c5a8516876,7868,external observer export/snapshot; see native-export-meta and observer-corrections
+evidence/platform/platform-originals/scripts/prep_data.py,071b6c0038d923c42128e249a48d5d2d2a31601ba221a026a5b0df8f99a19aa3,10266,external observer export/snapshot; see native-export-meta and observer-corrections
+evidence/platform/replay-green.json,63a18bf9529f1c3f8dc11f78a8b6cff911ab310734fd62714b8e3164420d24a3,3417,external observer export/snapshot; see native-export-meta and observer-corrections
+evidence/platform/replay-red.json,199f53815b6f2942ef893a0166b909bb6c25fda2ad2135125d93ef62e7430859,675,external observer export/snapshot; see native-export-meta and observer-corrections
+evidence/platform/submitted-input-001.txt,1fdaf02ccf21fcca2a4fa28b34ed7e4b5fff28d22417d71ec7ccd25cb868b105,5443,external observer export/snapshot; see native-export-meta and observer-corrections
+evidence/platform/submitted-input-002.txt,e9dbed4e7a92ad764aa75aa303cbfcfe8590dd3c12c2ac894c651c381f7f8b4d,776,external observer export/snapshot; see native-export-meta and observer-corrections
+evidence/platform/submitted-input-003.txt,39343fd375ef7339f1794ab1746811f5f9618c55416f4e6455fa1962a04f30d0,679,external observer export/snapshot; see native-export-meta and observer-corrections
+evidence/platform/submitted-input-004.txt,ce17fd6c9dc1a4387a0d94af5323adc987aaecf05a27f71c003b3dfff8feade7,649,external observer export/snapshot; see native-export-meta and observer-corrections
+evidence/platform/submitted-input-005.txt,8b68496bad9a44fafe9890e3784abe8d0ffc8cec4f4cabdcadcf4209a76ea7a4,836,external observer export/snapshot; see native-export-meta and observer-corrections
+evidence/platform/submitted-input-006.txt,84b9caaa0ff76ed458e8bda3cfade8075e6d7b97b64c2a0d66bc562acdeb28ca,2911,external observer export/snapshot; see native-export-meta and observer-corrections
+reports/observer-validation.json,64f9f47f2969d2f693a7bf2b98c078ef5fee952181d31fde1c63cd9a49b0de50,1290,external observer export/snapshot; see native-export-meta and observer-corrections

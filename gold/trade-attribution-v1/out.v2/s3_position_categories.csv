@@ -1,0 +1,11 @@
+segment,phase,category,delta_gross
+ALL,close_to_open,same_position,0.0
+ALL,close_to_open,baseline_only,96440.0
+ALL,close_to_open,filtered_only,-43940.0
+ALL,close_to_open,opposite,-240.0
+ALL,close_to_open,both_flat,0.0
+ALL,open_to_close,same_position,0.0
+ALL,open_to_close,baseline_only,-34220.0
+ALL,open_to_close,filtered_only,-8840.0
+ALL,open_to_close,opposite,-4480.0
+ALL,open_to_close,both_flat,0.0

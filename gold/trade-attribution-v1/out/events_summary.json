@@ -1,0 +1,26 @@
+{
+ "pairs": 522,
+ "unmatched_baseline": 238,
+ "unmatched_filtered": 135,
+ "chains": {
+  "baseline": 33470.0,
+  "filtered": 44030.0
+ },
+ "roll_continuations": 6,
+ "pending": 1,
+ "cause_summary": {
+  "entry_delay_adverse_px": [
+   111,
+   129000.0
+  ],
+  "filtered_later_exit_adverse_px": [
+   95,
+   -87440.0
+  ]
+ },
+ "unmatched_baseline_net_test23": {
+  "test2": -8840.0,
+  "test3": 22420.0
+ },
+ "fails": []
+}

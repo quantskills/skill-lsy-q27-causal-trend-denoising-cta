@@ -1,0 +1,22 @@
+{
+  "eval_days": 243,
+  "first": "20250102",
+  "last": "20251231",
+  "quarters": {
+    "Q1": 57,
+    "Q2": 60,
+    "Q3": 66,
+    "Q4": 60
+  },
+  "roll_effective_dates": [
+    "20250103",
+    "20250228",
+    "20250506",
+    "20250630",
+    "20250901",
+    "20251114"
+  ],
+  "coverage_check": "every (mapped contract, eval day) has 111 or 45 bars",
+  "output_csv": "data-2025/main-contract-map-2025.csv",
+  "output_csv_sha256": "70666f1c8f0f8d1d19bad72402f64cf5b6e56d98112e35bf6c62a7f84b57309d"
+}

@@ -1,0 +1,44 @@
+{
+  "tests_total_gross": -37680.0,
+  "expected": -37680.0,
+  "per_segment": {
+    "test1": 2920.0,
+    "test2": -15720.0,
+    "test3": -24880.0
+  },
+  "class_tests": {
+    "delayed_entry": {
+      "bars": 1174,
+      "gross": -134620.0
+    },
+    "early_exit": {
+      "bars": 136,
+      "gross": 31640.0
+    },
+    "undetermined": {
+      "bars": 494,
+      "gross": 65300.0
+    }
+  },
+  "stats": {
+    "delayed_entry": 1174,
+    "undetermined_no_overlap": 428,
+    "early_exit": 136,
+    "undetermined_multi": 66,
+    "undetermined_no_unique_leg": 0
+  },
+  "n_bars": 1804,
+  "n_legs": 293,
+  "sensitivity": {
+    "alt_noov_after_delayed": {
+      "delayed_entry": -134620.0,
+      "undetermined": 65300.0,
+      "early_exit": 31640.0
+    },
+    "alt_multi_nearest": {
+      "delayed_entry": -144440.0,
+      "undetermined": 81540.0,
+      "early_exit": 25220.0
+    }
+  }
+}

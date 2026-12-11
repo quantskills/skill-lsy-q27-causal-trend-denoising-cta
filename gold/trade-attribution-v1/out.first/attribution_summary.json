@@ -1,0 +1,20 @@
+{
+ "s1_ok": false,
+ "s1": {
+  "dev": 1833740.0,
+  "test1": 1112570.0,
+  "test2": 1541770.0,
+  "test3": 472140.0,
+  "tests": 3126480.0
+ },
+ "overall_net_diff": 4960220.0,
+ "s3_ok": false,
+ "s3_classes": {
+  "same_position": 0.0,
+  "baseline_only": 0.0,
+  "filtered_only": 0.0,
+  "opposite": 0.0,
+  "both_flat": 0.0,
+  "TOTAL": 0.0
+ }
+}

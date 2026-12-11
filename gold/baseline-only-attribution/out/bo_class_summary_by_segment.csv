@@ -1,0 +1,10 @@
+segment,class,bars,gross_cny
+test1,delayed_entry,422,-30560.0
+test1,early_exit,24,1240.0
+test1,undetermined,117,32240.0
+test2,delayed_entry,384,-41960.0
+test2,early_exit,52,10840.0
+test2,undetermined,205,15400.0
+test3,delayed_entry,368,-62100.0
+test3,early_exit,60,19560.0
+test3,undetermined,172,17660.0
