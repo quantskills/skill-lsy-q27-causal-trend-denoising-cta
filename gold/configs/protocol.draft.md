@@ -96,4 +96,4 @@ a = floor(0.4×193) = 77；剩余 116 按边界 a+floor(i·116/3) 切 3 段：
 - [ ] D=0.80 上传回执（未提供，不得虚构）
 
 ## 13. 可复跑性
-- `scripts/prep_data.py`（合并、逐字段去重审计、覆盖审计）；请求记录 `evidence/requests.json`；完整性 `data/manifest.json`（SHA256）。
+- 数据准备脚本（原 `prep_data.py`，原始数据已按 DATA_OMITTED.md 省略）（合并、逐字段去重审计、覆盖审计）；请求记录 `evidence/requests.json`；完整性 `data/manifest.json`（SHA256）。

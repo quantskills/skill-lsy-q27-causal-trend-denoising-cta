@@ -14,6 +14,8 @@
 ---
 <!-- LIANGSHUYUAN:BADGE:END -->
 
+简体中文 | [English](README.en.md)
+
 # QuantStudio · AU CTA 因果趋势去噪
 
 交付状态为**送审稿**。历史研究和有界离线执行复跑已留证。模拟赛柜台回执、DeepSeek Flash 原始评审输出及选题受理回执待补。
@@ -105,3 +107,14 @@ PY
 - 历史合约选择使用上一交易日的供应商主力行作为代理。发布与修订时间缺失。行情采用收盘信号、下一可交易 bar 原始开盘价加滑点的离线成交模型。由此得到的是固定假设下的研究结果。
 - 本工作流涵盖等价历史回放。柜台受理、成交、保证金、拒单或部分成交、实际扣费仍待模拟赛核验。范围及先后顺序见[证据索引](EVIDENCE-INDEX.md)。
 - 请用[主报告](REPORT.md)作为正文。包内 `gold/` 的历史报告、失败日志和早期草稿保留各自阶段的结论与修订轨迹。
+
+## 风险边界、社区声明与开源协议
+
+- **数据来源**：SHFE AU specific-contract 5-minute/1-minute futures prices and exchange fee schedules from PandaData (large raw caches omitted per `DATA_OMITTED.md`).
+- **核心假设**：Causal filter calculations use only observations at or before each bar close; contract rolls follow the archived dominant-contract mapping.
+- **关键参数**：5-minute bar interval, frozen breakout lookbacks, causal denoising filter cutoffs, AU exchange fee tables, and 2025/2026 split windows.
+- **适用限制**：Empirical scope is limited to SHFE gold (AU) at 5-minute resolution under frozen parameters; prospective live execution receipts remain pending.
+- **风险边界**：Intraday futures CTA strategies incur slippage, overnight gap risk, and leverage exposure; this study is strictly for research and methodology review.
+- **非投资建议声明**：本仓库内容仅用于量化研究与教育学习，**不构成任何投资建议**、交易要约或收益承诺；历史回测与样本研究不代表未来表现。
+- **社区项目状态**：本项目由量枢院（PandaAI 生态下的 AI 量化研究共创社区，非 QuantSkills 下属机构）成员 **熊出来没** 共创贡献，属于 QuantSkills 社区项目（Community Project），未宣称获得 QuantSkills 官方认证或背书。
+- **开源协议**：本项目采用 [GNU GPL-3.0-only](LICENSE) 开源协议。

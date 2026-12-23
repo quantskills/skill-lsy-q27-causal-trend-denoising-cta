@@ -23,7 +23,7 @@ cd gold/dev && /opt/anaconda3/bin/python3 -m unittest discover -s tests -v
 - 不计算盈亏/费用；信号与成交均为本地 synthetic 语义事件，非真实委托。
 - 缺口只用显式外部标记（`Bar.gap`），无时间差启发式、无内置日历。
 - 无换月执行实现；跨合约仅保证状态隔离与禁止跨合约 pending 成交。
-- 真实数据 smoke 仅限 ≤240 根、截止 ≤2026-04-30 的开发期前缀（见 `../evidence/implementation/smoke-input-meta.json`）。
+- 真实数据 smoke 仅限 ≤240 根、截止 ≤2026-04-30 的开发期前缀（见 原 `gold/evidence/implementation/smoke-input-meta.json`（见 DATA_OMITTED.md））。
 
 ## 测试
 - 42 个用例：`test_kalman.py`(4) `test_rules.py`(13) `test_execution.py`(6) `test_gap_contract.py`(7) `test_smoke_real.py`(4) `test_riskblock.py`(3) `test_time_semantics.py`(5)。

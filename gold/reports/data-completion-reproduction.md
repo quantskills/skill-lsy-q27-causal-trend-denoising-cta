@@ -1,6 +1,6 @@
 # 黄金补充数据：离线复跑入口
 
-这份说明由外部交付观察者整理。四个运行脚本、数据查询及导出由 QuantStudio 真实会话执行；原始输入输出见 `../evidence/data-completion/native-events.jsonl`。无需安装依赖或联网，使用已核验的 `/opt/anaconda3/bin/python3`（Python 3.12，标准库）。
+这份说明由外部交付观察者整理。四个运行脚本、数据查询及导出由 QuantStudio 真实会话执行；原始输入输出见 原 `gold/evidence/data-completion/native-events.jsonl`（见 DATA_OMITTED.md）。无需安装依赖或联网，使用已核验的 `/opt/anaconda3/bin/python3`（Python 3.12，标准库）。
 
 ## 一次复跑并核验十个输出
 
@@ -42,4 +42,4 @@ PY
 - 主力映射的判定规则、历史发布时间及修订记录仍未取得。前映射 `shift(1)` 是约定，不能替代 PIT 证据。用户提供的最新接口文档核验结论见补数报告。
 - 正式协议仍为 DRAFT，本次未计算策略收益或执行委托。缺少映射 PIT/接收证据时，不能将这份离线数据交付称为正式无泄漏回测已经就绪。
 
-来源、逐笔补充、独立探针及当前交付文件哈希见 [补数报告](data-completion.md) 与 `../evidence/data-completion/delivery-index.csv`。
+来源、逐笔补充、独立探针及当前交付文件哈希见 [补数报告](data-completion.md) 与 原 `gold/evidence/data-completion/delivery-index.csv`（见 DATA_OMITTED.md）。

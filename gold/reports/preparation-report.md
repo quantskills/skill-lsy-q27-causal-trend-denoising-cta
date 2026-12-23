@@ -25,7 +25,7 @@
 | 文件清单+SHA256（68 项；不含自身与索引） | `data/manifest.json` |
 | 证据索引 | `reports/evidence-index.csv` |
 | 手续费证据 | `evidence/fees/sources.json` + 原始 HTML |
-| 可复跑脚本 | `scripts/prep_data.py` |
+| 可复跑脚本 | 原 `prep_data.py`（已按 DATA_OMITTED.md 省略原始数据） |
 | 协议草案 | `configs/protocol.draft.md` |
 
 ## 3. 主力映射与 PIT 规则

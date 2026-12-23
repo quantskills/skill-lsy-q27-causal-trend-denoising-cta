@@ -13,7 +13,7 @@ $PY observer_check.py                        # 独立核验 V1/V2/V3 + 临时目
 
 输入（只读，SHA 见 evidence/baseline-only-attribution/input-sha.json）：
 - `../backtest/out/trades.csv`（冻结成交/持仓腿，含 6 条 ROLL 腿）
-- `../trade-attribution-v1/out/s3_bar_intervals.csv`（S3 逐 bar 区间分类）
+- 原 `gold/trade-attribution-v1/out/s3_bar_intervals.csv`（本地复跑生成）（S3 逐 bar 区间分类）
 - `../trade-attribution-v1/out/s3_position_categories_by_segment.csv`（逐段核对基准）
 - `../trade-attribution-v1/out/s4_event_chains_all.csv`（背景核对用）
 - 本批脚本 classify.py / synthetic_checks.py / observer_check.py

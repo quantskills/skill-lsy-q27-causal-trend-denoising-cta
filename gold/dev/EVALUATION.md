@@ -28,7 +28,7 @@ cd gold/dev && /opt/anaconda3/bin/python3 -m unittest discover -s tests -v
 - 不计算盈亏/费用；信号与成交均为本地 synthetic 语义事件，非真实委托。
 - 缺口只用显式外部标记（`Bar.gap`），无时间差启发式、无内置日历。
 - 无换月执行实现；跨合约仅保证状态隔离与禁止跨合约 pending 成交。
-- 真实数据 smoke 仅限 ≤240 根、截止 ≤2026-04-30 的开发期前缀（见 `../evidence/implementation/smoke-input-meta.json`）。
+- 真实数据 smoke 仅限 ≤240 根、截止 ≤2026-04-30 的开发期前缀（见 原 `gold/evidence/implementation/smoke-input-meta.json`（见 DATA_OMITTED.md））。
 
 ## 测试
 - 76 个用例：`test_kalman.py`(4) `test_rules.py`(13) `test_execution.py`(6) `test_gap_contract.py`(7) `test_smoke_real.py`(4) `test_riskblock.py`(3) `test_time_semantics.py`(5)；
@@ -37,7 +37,7 @@ cd gold/dev && /opt/anaconda3/bin/python3 -m unittest discover -s tests -v
 
 日志勘误：早期部分 RED 日志的 EXIT 是管道末端状态，详见核验报告；独立最终复跑42项与4项边界探针均实测exit 0。保守缺口阻断只用于开发核验，尚未冻结为最终研究规则。
 
-本轮证据见 `../evidence/evaluation/`，报告见 `../reports/evaluation-validation.md`。从项目外复跑：
+本轮证据见 评估证据目录（原 `gold/evidence/evaluation/`，见 DATA_OMITTED.md），报告见 `../reports/evaluation-validation.md`。从项目外复跑：
 ```bash
 cd /Users/dmiwu/Documents/QuantSkills/cta-causal-denoising/gold/dev
 /opt/anaconda3/bin/python3 -m unittest discover -s tests -v

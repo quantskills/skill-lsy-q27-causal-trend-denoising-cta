@@ -44,7 +44,7 @@
 
 Kalman−基线：dev +34,490，test1 +14,830，test2 −13,460，test3 −25,300元。三个测试段合计基线168,370、Kalman144,440，**Kalman少23,930元**；全窗优势依赖开发段减亏。三个测试段只有一段改善，不构成稳健改进。
 
-![独立核验的权益与分段增量](../evidence/backtest/observer-equity-comparison.png)
+> 图表省略：`gold/evidence/backtest/observer-equity-comparison.png`（详见仓库根目录 [DATA_OMITTED.md](../../DATA_OMITTED.md)）
 
 ## 3. 假突破与滞后
 
